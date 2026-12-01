@@ -1,0 +1,28 @@
+{
+ "locked_utc": "2026-10-04T22:33:42+00:00",
+ "version": "krt14_signed_v1",
+ "files": {
+  "spot_depth_signed.csv": "25a48bb9414acac54650293b6fe5cdaaa3916e5d2d0ff50bba26c6fadf08dccd",
+  "coverage.csv": "6b569e77522bc90bdc9ada880d17d3c42d36297752c13b2db81e38e2d90c7e63",
+  "signed_reference_tests.json": "5e3827c6da18b6bb548855648a054a76753ffb9639e618db8d5de555178ce979",
+  "orientation_manifest.json": "7163907ebe6cff51da5a8f6e9a14b418b0b220486c0005237054fd75881ed19f"
+ },
+ "draft_files_identical": {
+  "spot_depth_signed.csv": true,
+  "coverage.csv": true,
+  "signed_reference_tests.json": true
+ },
+ "boundary_sha256": "4389474097fd28e05b8675cbbada1591401a2372ff7a82094d45928c30688ca1",
+ "spot_depth_sha256": "75e3dee48d3d529f6a4284fa1baedb2bf98ad7b0ea1715f4fb28272b165287ae",
+ "totals": {
+  "n_spots": 5562,
+  "n_deep": 4584,
+  "n_superficial": 503,
+  "n_on_line": 0,
+  "n_unknown": 475,
+  "n_valid": 5087
+ },
+ "results_directory_existed": false,
+ "signed_reference_script_sha256": "d7c519e70732b24175d7ab50200881902ed8d2ee0a65dc21090d32d06b3cda79",
+ "never_relocked": true
+}

@@ -1,0 +1,10 @@
+dataset,cohort,list1,list2,n1,n2,n_shared,jaccard,note
+skin_A1B1_6unit,telogen skin,A_native_BY,B_native_BH,1646,2470,1364,0.4956395348837209,union over units; no cohort-level FDR
+skin_A1B1_6unit,telogen skin,A_native_BY,C_top2000,1646,6183,1372,0.21248257704816478,union over units; no cohort-level FDR
+skin_A1B1_6unit,telogen skin,B_native_BH,C_top2000,2470,6183,2035,0.30749471139317014,union over units; no cohort-level FDR
+skin_C1D1,anagen skin,A_native_BY,B_native_BH,3120,4551,2272,0.42081867012409707,union over units; no cohort-level FDR
+skin_C1D1,anagen skin,A_native_BY,C_top2000,3120,7550,2068,0.24040920716112532,union over units; no cohort-level FDR
+skin_C1D1,anagen skin,B_native_BH,C_top2000,4551,7550,3152,0.3522181249301598,union over units; no cohort-level FDR
+SI_C1D1,small intestine,A_native_BY,B_native_BH,8147,9340,6879,0.6484728506787331,union over units; no cohort-level FDR
+SI_C1D1,small intestine,A_native_BY,C_top2000,8147,6572,4205,0.3999429332318813,union over units; no cohort-level FDR
+SI_C1D1,small intestine,B_native_BH,C_top2000,9340,6572,5341,0.5052502128464668,union over units; no cohort-level FDR

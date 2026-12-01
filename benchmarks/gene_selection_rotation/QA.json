@@ -1,0 +1,249 @@
+{
+ "task": "svg_sparkx_comparison_20261016",
+ "generated_utc": "2026-10-16T23:49:37+00:00",
+ "n_checks": 30,
+ "n_failed_required": 0,
+ "checks": [
+  {
+   "id": "cohorts_27_units",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "units": 27,
+    "spots": {
+     "SI_C1D1": 4269,
+     "skin_A1B1_6unit": 1392,
+     "skin_C1D1": 3888
+    }
+   }
+  },
+  {
+   "id": "telogen_excluded_units_absent",
+   "passed": true,
+   "required": true,
+   "detail": [
+    "A1_1",
+    "A1_2",
+    "A1_3",
+    "A1_4",
+    "B1_1",
+    "B1_2"
+   ]
+  },
+  {
+   "id": "raw_counts_provenance",
+   "passed": true,
+   "required": true,
+   "detail": "telogen npz == A1/B1 h5 counts; cohort total_UMI == sum over all features (telogen, anagen)"
+  },
+  {
+   "id": "input_sources_unchanged",
+   "passed": true,
+   "required": true,
+   "detail": "14 source files re-hashed"
+  },
+  {
+   "id": "same_gene_universe_all_methods",
+   "passed": true,
+   "required": true,
+   "detail": "universe recomputed from raw counts == genes.csv == genes tested by A, B and C in all 27 units"
+  },
+  {
+   "id": "official_sparkx_call",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "commit": "a8b4bf27b804604dfda53da42992f100b8e4e727",
+    "tarball_sha256": "3823e69f444a2fb800e24eff726a92460dd28f878977686cb0ad5ae3bd3490b4"
+   }
+  },
+  {
+   "id": "custom_frozen_function_identical",
+   "passed": true,
+   "required": true,
+   "detail": "frozen spark_unit() gene set == wrapper gene set in all 27 units"
+  },
+  {
+   "id": "native_q_reproduced",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "A_BY": 8.003320228766597e-14,
+    "B_BH": 7.077671781985373e-15
+   }
+  },
+  {
+   "id": "no_na_or_dropped_genes",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "A_na": 0,
+    "B_na": 0
+   }
+  },
+  {
+   "id": "hvg_official_seurat_v3",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "args": {
+     "flavor": "seurat_v3",
+     "n_top_genes": 2000,
+     "batch_key": null
+    },
+    "identical_on_moved_input": true
+   }
+  },
+  {
+   "id": "rotation_complete",
+   "passed": true,
+   "required": true,
+   "detail": "9 moved variants x 27 units for A, B; C reuse flagged"
+  },
+  {
+   "id": "calibration_complete",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "groups": 108,
+    "reps_min": 100,
+    "reps_max": 100
+   }
+  },
+  {
+   "id": "calibration_panel_and_cleanup",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "panel_min": 1000,
+    "panel_max": 1000,
+    "leftover_tmp": []
+   }
+  },
+  {
+   "id": "simulation_spec_frozen",
+   "passed": true,
+   "required": true,
+   "detail": "d41890404151a3292a90a1289d81363c6249392f08cb0174d350596a50f0d45f"
+  },
+  {
+   "id": "simulation_complete",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "groups": 243,
+    "reps_min": 20
+   }
+  },
+  {
+   "id": "truth_written_before_results",
+   "passed": true,
+   "required": true,
+   "detail": "truth.npz of every unit predates its results"
+  },
+  {
+   "id": "all_jobs_exit_0",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "n_jobs": 216,
+    "failed": []
+   }
+  },
+  {
+   "id": "concurrency_at_most_8",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "max_concurrent_job_processes": 8,
+    "note": "each job runs Python then its R batch sequentially; BLAS single-threaded"
+   }
+  },
+  {
+   "id": "record_PROTOCOL.json",
+   "passed": true,
+   "required": true,
+   "detail": "PROTOCOL.json"
+  },
+  {
+   "id": "record_SIMULATION_SPEC.json",
+   "passed": true,
+   "required": true,
+   "detail": "SIMULATION_SPEC.json"
+  },
+  {
+   "id": "record_ENVIRONMENT.json",
+   "passed": true,
+   "required": true,
+   "detail": "ENVIRONMENT.json"
+  },
+  {
+   "id": "record_INPUT_MANIFEST.json",
+   "passed": true,
+   "required": true,
+   "detail": "INPUT_MANIFEST.json"
+  },
+  {
+   "id": "record_STAGE1_COMPLETE.json",
+   "passed": true,
+   "required": true,
+   "detail": "STAGE1_COMPLETE.json"
+  },
+  {
+   "id": "report_rendered",
+   "passed": true,
+   "required": true,
+   "detail": "REPORT_zh.html self-contained, formulas typeset"
+  },
+  {
+   "id": "methods_en",
+   "passed": true,
+   "required": true,
+   "detail": "METHODS_en.txt"
+  },
+  {
+   "id": "figures_png_svg",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "n_png": 16,
+    "missing_svg": []
+   }
+  },
+  {
+   "id": "report_term_lint",
+   "passed": true,
+   "required": true,
+   "detail": "0 violations"
+  },
+  {
+   "id": "report_setup_blocks_generated",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "n_setup_blocks": 3
+   }
+  },
+  {
+   "id": "stage1_records_unchanged_since_STAGE1_COMPLETE",
+   "passed": true,
+   "required": true,
+   "detail": "33 files re-hashed"
+  },
+  {
+   "id": "runtime_module_versions_recorded",
+   "passed": true,
+   "required": true,
+   "detail": {
+    "numpy_worker": "2.5.3",
+    "note": "numpy is imported before env/pylib is put on sys.path"
+   }
+  }
+ ],
+ "statements": {
+  "no_training": "no CoSpaceFold / GASTON training, PCA, MI, alignment or model selection",
+  "no_old_metrics": "no correlation / AUROC / W1 recomputed",
+  "no_agents": "no LLM sub-agent was started; no heartbeat or monitor was created",
+  "isolation": "all new outputs under svg_sparkx_comparison_20261016; inputs and caches read only"
+ }
+}

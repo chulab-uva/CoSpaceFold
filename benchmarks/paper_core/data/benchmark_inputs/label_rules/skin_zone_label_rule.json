@@ -1,0 +1,35 @@
+{
+ "rule_source": {
+  "manifest": "/workspace/run_gaston/skin_zone_marker_si_parity_bench/reference/marker_manifest_telogen.json",
+  "sha256": "c1571d2ce53ae35030d51ffcbd9c15a643300249c8bebc9b940fff3bea8c55e2",
+  "label_rules_main": {
+   "top_score_min": 0.5,
+   "margin_min": 0.5,
+   "min_genes_detected_in_winner": 2,
+   "min_module_counts": 3
+  },
+  "function": "/workspace/run_gaston/skin_zone_marker_si_parity_bench/scripts/evallib.py",
+  "function_sha256": "e681545af17aefd8d25a48414d322931f21f9f889ee0b1be01b6a505a1fa03ce",
+  "copied_function_equals_source": true
+ },
+ "audited_semantics": {
+  "winner": "argmax of the module scores (np.argsort(-S) with NaN as -inf)",
+  "top_score": "uncertain when top score < 0.5 (strict '<' makes exactly 0.5 pass)",
+  "margin": "uncertain when (top - runner-up) < 0.5 (an exact tie has margin 0 and is uncertain whichever module argsort ranks first)",
+  "detection": "winner module needs >= 2 genes with count > 0",
+  "counts": "winner module needs a total count >= 3",
+  "single_module": "uncertain when fewer than 2 modules are evaluable",
+  "evaluability": "all 17 genes valid in both BASE references (scores finite for every spot)"
+ },
+ "auroc_rule_source": {
+  "file": "/workspace/run_gaston/skin_a1b1_unit_adjacent_20261003/scripts/common_ua.py",
+  "sha256": "deebd23fa1d6a29e5b34c51a3a728fa9eeb8188cbed299aa221cccd39cfae9f6",
+  "min_side": 10,
+  "note": "relation_eval: formal AUROC needs >= 10 spots on BOTH sides; AUROC = (greater + 0.5 equal) / pairs over all (low, high) pairs; a constant score gives 0.5; no abs, no max(AUC, 1-AUC)"
+ },
+ "parity_reference_lock": {
+  "file": "/workspace/run_gaston/skin_zone_marker_si_parity_bench/reference/reference_lock.json",
+  "sha256": "4210890730c60f1d272125cf36c8da2dae5189be3db3682edc3b7b7a29b1f47c",
+  "cd_npz_sha256": "ca48f45f7b342018f9a791a6c5abc94e67d58c557e2cd5301e09e522cd2a1818"
+ }
+}

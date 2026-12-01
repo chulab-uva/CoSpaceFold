@@ -1,0 +1,28 @@
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# work folders and outputs written by the README quick start and the tutorials
+/runs/
+/results/
+tutorials/current/data/
+tutorials/current/runs/
+tutorials/current/results/
+
+# small-intestine tutorial data: a GitHub release asset, never git blobs (see tutorials/small_intestine/README.md)
+tutorials/small_intestine/inputs/
+tutorials/small_intestine/runs/
+tutorials/small_intestine/results/
+tutorials/small_intestine/source_data/
+tutorials/small_intestine/official_spacefold/
+tutorials/small_intestine/*.tar.gz
+tutorials/small_intestine/*.tar.gz.part
+
+# downloaded release archives and the unpacked full benchmark archive
+cospacefold-*.tar.gz
+CoSpaceFold_paper_benchmarks/

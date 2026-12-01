@@ -1,0 +1,178 @@
+{
+ "locked_at_utc": "2026-10-05T05:00:51+00:00",
+ "files": {
+  "krt14/skin_A1B1_6unit_krt14_signed.csv": "7884d2e41208da73afe70d6dc63cf88195d57e9e4de76d4068eb1e133a4fb38c",
+  "krt14/skin_A1B1_6unit_coverage.csv": "005c811bd4b6146c621bd4d8e2815b7037e76e2494ddb91186eef8273ac89b88",
+  "krt14/skin_C1D1_krt14_signed.csv": "918f3c648b1f4183255838b68a326ddcbec2ff923df7dd3572de52284373f960",
+  "krt14/skin_C1D1_coverage.csv": "342f29b5942bb5828a87d11dc44ed111794c5605ceaca9516ecc201e6e314025",
+  "skin_marker/skin_C1D1_marker_reference.npz": "a95d18136ee9589ae3da537754c4a15219de4d93a1b1a01c8818a43a5242b052",
+  "skin_marker/skin_A1B1_6unit_marker_reference.npz": "e2d61f1eb234d614100b48827262d82e38bfe55b764c1e914814d2db3379e5c9",
+  "si/reference.npz": "6920bddcb77d287e6ab084aff46c7a670c29f57c93394c5110694f9d42c7c283"
+ },
+ "checks": {
+  "krt14": {
+   "skin_A1B1_6unit": {
+    "n_spots": 1392,
+    "n_rows_of_the_old_dataset_table": 1674,
+    "n_reference_valid": 1257,
+    "n_negative": 202,
+    "n_unknown_NA": 135,
+    "values_unchanged": true,
+    "negative_kept": true,
+    "excluded_units_present": false,
+    "source_sha256": "25a48bb9414acac54650293b6fe5cdaaa3916e5d2d0ff50bba26c6fadf08dccd",
+    "min_valid_per_unit": 116
+   },
+   "skin_C1D1": {
+    "n_spots": 3888,
+    "n_rows_of_the_old_dataset_table": 3888,
+    "n_reference_valid": 3550,
+    "n_negative": 253,
+    "n_unknown_NA": 338,
+    "values_unchanged": true,
+    "negative_kept": true,
+    "excluded_units_present": false,
+    "source_sha256": "25a48bb9414acac54650293b6fe5cdaaa3916e5d2d0ff50bba26c6fadf08dccd",
+    "min_valid_per_unit": 289
+   }
+  },
+  "skin_marker": {
+   "skin_C1D1": {
+    "source": "/workspace/run_gaston/skin_zone_marker_si_parity_bench/reference/skin_C1D1/spot_reference_v2.npz",
+    "source_sha256": "ca48f45f7b342018f9a791a6c5abc94e67d58c557e2cd5301e09e522cd2a1818",
+    "cached_position_equals_formula_max_abs_diff": 0.0,
+    "implementation_reproduces_cache": {
+     "all_genes_valid": true,
+     "scores_max_abs_diff": 0.0,
+     "z_max_abs_diff": 0.0,
+     "position_max_abs_diff": 0.0
+    },
+    "n_spots": 3888,
+    "n_all_finite": 3888,
+    "label_main_counts": {
+     "uncertain": 2042,
+     "M": 714,
+     "E": 424,
+     "A": 355,
+     "D": 353
+    },
+    "position_ranges": {
+     "with_M": [
+      1.1422872913778743,
+      3.724687741959178
+     ],
+     "without_M": [
+      1.0789196452876466,
+      2.963612818393046
+     ]
+    }
+   },
+   "skin_A1B1_6unit": {
+    "n_spots": 1392,
+    "all_17_genes_valid": true,
+    "implementation_reproduces_old_8unit_cache": {
+     "all_genes_valid": true,
+     "scores_max_abs_diff": 0.0,
+     "z_max_abs_diff": 0.0,
+     "position_max_abs_diff": 0.0
+    },
+    "counts_equal_cached_counts_of_the_same_spots": true,
+    "standardised_over": "the 1392 spots of the six retained units (B1_3 / B1_4 contribute to no mean or sd)",
+    "difference_from_old_8unit_values_on_the_same_spots": {
+     "scores_max_abs_diff": 0.2589099222494713,
+     "position_with_M_max_abs_diff": 0.1773887081766068,
+     "spearman_with_M": 0.9974529929201772,
+     "spearman_without_M": 0.9996431178995628,
+     "note": "expected to differ: the standardisation cohort changed; the formula did not"
+    },
+    "share_of_spots_with_largest_weight": {
+     "E": 0.3764367816091954,
+     "D": 0.2442528735632184,
+     "A": 0.17456896551724138,
+     "M": 0.20474137931034483
+    },
+    "position_ranges": {
+     "with_M": [
+      1.4447577308141792,
+      3.7725082028128645
+     ],
+     "without_M": [
+      1.2522556137124083,
+      2.9472471833496767
+     ]
+    }
+   }
+  },
+  "si": {
+   "md5": "10a041a99d3f6a587b558179c9992a55",
+   "n_spots": 4269,
+   "zc_range": [
+    2.1868748805036313,
+    3.8767542772637693
+   ],
+   "zlab_counts": {
+    "1": 2025,
+    "2": 382,
+    "3": 528,
+    "4": 734,
+    "5": 600
+   },
+   "n_marker_genes": 2005,
+   "marker_genes_per_zone": {
+    "1": 578,
+    "2": 396,
+    "3": 399,
+    "4": 256,
+    "5": 376
+   },
+   "normalisation": "per-slide median-library normalisation + log1p (as stored by si_side_by_side_bench; NOT CP10k); unchanged",
+   "coordinate_derived": false,
+   "zone5_spots_in_C1_1": 7
+  }
+ },
+ "modules": [
+  "E",
+  "D",
+  "A",
+  "M"
+ ],
+ "genes": {
+  "E": [
+   "Krt1",
+   "Krt10",
+   "Krtdap"
+  ],
+  "D": [
+   "Col1a1",
+   "Col1a2",
+   "Col3a1",
+   "Dcn",
+   "Lum"
+  ],
+  "A": [
+   "Adipoq",
+   "Plin1",
+   "Cidec"
+  ],
+  "M": [
+   "Acta1",
+   "Myh1",
+   "Myh4",
+   "Ckm",
+   "Tnnt3",
+   "Tnnc2"
+  ]
+ },
+ "no_model_axis_read": true,
+ "axes_existed_at_lock": false,
+ "rule": "frozen before any axis of this experiment exists; the evaluation refuses to run if a listed file changes",
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0"
+ }
+}

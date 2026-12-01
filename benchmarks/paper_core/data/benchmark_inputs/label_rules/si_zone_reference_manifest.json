@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-09-24 16:47:27",
+  "config_md5": "01e5ce9677852e9b74c12627eace9661",
+  "basis": "scripts/mgb_eval.py::gt_zone SI branch",
+  "gene_file": "SI_LI/SpaceFold_paper_data/zone_landmark_genes.csv",
+  "gene_file_md5": "4c0f11d146144309c99cd7a9ee2ce5a0",
+  "zone_order": "Cluster 1 = crypt/bottom ... Cluster 5 = villus tip",
+  "n_zones": 5,
+  "normalization_per_slide": {
+    "C1": {
+      "h5": "SI_LI/visium_dat/WTSI1_C1_outs/filtered_feature_bc_matrix.h5",
+      "n_spots_in_h5": 2097,
+      "n_genes_in_h5": 32285,
+      "normalize_total_target_sum": "None -> median of per-spot total counts over ALL spots in this h5",
+      "median_total_counts_all_spots": 10199.0,
+      "log1p": true,
+      "fit_sample_range": "all spots of this h5 (not only the cohort)",
+      "cohort_spots": 1984,
+      "cohort_spots_with_expression": 1984
+    },
+    "D1": {
+      "h5": "SI_LI/visium_dat/WTSI2_all_reads_D1_outs/filtered_feature_bc_matrix.h5",
+      "n_spots_in_h5": 2574,
+      "n_genes_in_h5": 32285,
+      "normalize_total_target_sum": "None -> median of per-spot total counts over ALL spots in this h5",
+      "median_total_counts_all_spots": 9009.0,
+      "log1p": true,
+      "fit_sample_range": "all spots of this h5 (not only the cohort)",
+      "cohort_spots": 2285,
+      "cohort_spots_with_expression": 2285
+    }
+  },
+  "detection_threshold": 0.05,
+  "zscore": "per gene over the cohort spots with data: (x - mean) / (std_ddof0 + 1e-9)",
+  "zone_score": "mean of z-scores of that zone's kept genes",
+  "label": "argmax zone score (+1); ties counted and reported",
+  "continuous": "sum_k k * softmax_k(score)",
+  "genes_defined_per_zone": {
+    "zone1": 614,
+    "zone2": 419,
+    "zone3": 422,
+    "zone4": 263,
+    "zone5": 400
+  },
+  "genes_present_both_slides_per_zone": {
+    "zone1": 581,
+    "zone2": 399,
+    "zone3": 414,
+    "zone4": 258,
+    "zone5": 383
+  },
+  "genes_kept_per_zone": {
+    "zone1": 578,
+    "zone2": 396,
+    "zone3": 399,
+    "zone4": 256,
+    "zone5": 376
+  },
+  "n_genes_kept_total": 2005,
+  "n_cohort": 4269,
+  "n_with_expression": 4269,
+  "n_valid": 4269,
+  "n_unevaluable_no_marker_detected": 0,
+  "n_unevaluable_missing_expression": 0,
+  "zone_label_counts_valid": {
+    "zone1": 2025,
+    "zone2": 382,
+    "zone3": 528,
+    "zone4": 734,
+    "zone5": 600
+  },
+  "zone_label_counts_per_slide": {
+    "C1": {
+      "zone1": 981,
+      "zone2": 244,
+      "zone3": 237,
+      "zone4": 316,
+      "zone5": 206
+    },
+    "D1": {
+      "zone1": 1044,
+      "zone2": 138,
+      "zone3": 291,
+      "zone4": 418,
+      "zone5": 394
+    }
+  },
+  "n_ties_at_argmax": 0,
+  "n_all_scores_negative": 529,
+  "gap_median": 0.14848163870368997,
+  "frac_gap_lt_0p1": 0.38018271257905834,
+  "frac_gap_lt_0p25": 0.6938393066291871,
+  "median_markers_detected": 1228.0,
+  "cross_zone_duplicates": 0,
+  "cross_check_vs_mgb_eval_cache": {
+    "file": "mg_bench/eval/SI_C1D1_axes.npz",
+    "n_compared": 4269,
+    "max_abs_zc_diff": 1.7763568394002505e-15,
+    "label_agreement": 1.0
+  },
+  "reference_md5": "10a041a99d3f6a587b558179c9992a55",
+  "seconds": 10.9
+}

@@ -1,0 +1,9 @@
+# Python >= 3.10. Versions used to build the package are in provenance/BUILD_ENVIRONMENT.json.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10
+# only for the two PDFs (code/make_benchmark_figures_pdf.py, code/build_note.py)
+reportlab>=4.0
+pypdf>=4.0

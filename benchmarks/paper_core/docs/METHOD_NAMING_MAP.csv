@@ -1,0 +1,19 @@
+legacy_internal_id,public_id,display_label,figure1_id,family,colour,marker
+S1,cospacefold_default,CoSpaceFold default,1.0,CoSpaceFold,#b2182b,o
+S1_tuned,cospacefold_auto,CoSpaceFold auto,2.0,CoSpaceFold,#e08214,^
+VG_official_official_20_20,vanilla_gaston_default,"Vanilla GASTON, default",3.0,Vanilla GASTON,#2166ac,s
+VG_official_w64,vanilla_gaston_cospacefold_default_structure,"Vanilla GASTON, CoSpaceFold-default structure",4.0,Vanilla GASTON,#4393c3,D
+VG_official_S1tuned_structure,vanilla_gaston_cospacefold_auto_structure,"Vanilla GASTON, CoSpaceFold-auto structure",5.0,Vanilla GASTON,#92c5de,p
+VG_official_w512,vanilla_gaston_oversized_512x3,"Vanilla GASTON, oversized [512,512,512]",6.0,Vanilla GASTON,#053061,h
+MG_authorC,multi_gaston_author_input,"Multi-GASTON, author input",7.0,Multi-GASTON,#1b7837,v
+SpaceFold_theta_default,spacefold_default,SpaceFold default,8.0,SpaceFold,#762a83,*
+SD_nowarmup_fixed,cospacefold_nowarmup_default_structure,CoSpaceFold without warm-up (default structure),,CoSpaceFold control,#7f7f7f,o
+SD_nowarmup_matched_S1tuned,cospacefold_nowarmup_auto_structure,CoSpaceFold without warm-up (auto-matched structure),,CoSpaceFold control,#b0b0b0,o
+gene,cospacefold_default_gene_only,Gene features only,,"CoSpaceFold default, feature ablation",#2166ac,o
+frac,cospacefold_default_fraction_only,Cell-type fractions only,,"CoSpaceFold default, feature ablation",#e08214,o
+combined,cospacefold_default_combined,Combined features (CoSpaceFold default),,"CoSpaceFold default, feature ablation",#762a83,o
+VG_official_w96,vanilla_gaston_w96,"Vanilla GASTON, 3-layer width 96",,Vanilla GASTON (Figure 10 width scan),#1f5fa8,o
+VG_official_w128,vanilla_gaston_w128,"Vanilla GASTON, 3-layer width 128",,Vanilla GASTON (Figure 10 width scan),#1f5fa8,o
+VG_official_w192,vanilla_gaston_w192,"Vanilla GASTON, 3-layer width 192",,Vanilla GASTON (Figure 10 width scan),#1f5fa8,o
+VG_official_w256,vanilla_gaston_w256,"Vanilla GASTON, 3-layer width 256",,Vanilla GASTON (Figure 10 width scan),#1f5fa8,o
+VG_official_w384,vanilla_gaston_w384,"Vanilla GASTON, 3-layer width 384",,Vanilla GASTON (Figure 10 width scan),#1f5fa8,o

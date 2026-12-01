@@ -1,0 +1,22 @@
+include README.md
+include MIGRATION_0.2_zh.md
+include CHANGELOG_zh.md
+include THIRD_PARTY_NOTICES.md
+include PROVENANCE.md
+include pyproject.toml
+recursive-include cospacefold *.py *.md
+recursive-include tests *.py
+recursive-include examples *.py *.md
+recursive-include docs *.md
+include tutorials/README.md
+recursive-include tutorials/current *.md *.ipynb
+recursive-include tutorials/developer *.ipynb
+include tutorials/small_intestine/README.md tutorials/small_intestine/DATA_ASSET.json tutorials/small_intestine/DATA_NOTICE.md
+recursive-include tutorials/small_intestine/tutorial *.md *.ipynb
+recursive-include tutorials/small_intestine/scripts *.py *.R *.md
+prune tutorials/small_intestine/inputs
+prune tutorials/small_intestine/runs
+prune tutorials/small_intestine/results
+prune tutorials/small_intestine/source_data
+prune tutorials/small_intestine/official_spacefold
+global-exclude __pycache__ *.pyc *.tar.gz

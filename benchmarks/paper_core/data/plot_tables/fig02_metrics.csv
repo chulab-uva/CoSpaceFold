@@ -1,0 +1,17 @@
+dataset,method,id,prediction_scale,spearman_pooled,n_spots,n_spots_cache,source_column,axis_min,axis_max,method_legacy,display_label
+skin_A1B1_6unit,cospacefold_default,1,global_rank,0.92497977826455335,1257,1257,rank__S1,0,1,S1,CoSpaceFold default
+skin_A1B1_6unit,cospacefold_auto,2,global_rank,0.92225187708868017,1257,1257,rank__S1_tuned,0,1,S1_tuned,CoSpaceFold auto
+skin_A1B1_6unit,vanilla_gaston_default,3,oriented_unranked,0.36258526280957437,1257,1257,oriented__VG_official_official_20_20,-4.7192206382751465,2.3164448738098145,VG_official_official_20_20,"Vanilla GASTON, default"
+skin_A1B1_6unit,vanilla_gaston_cospacefold_default_structure,4,oriented_unranked,0.34511504040105656,1257,1257,oriented__VG_official_w64,-2.6744406223297119,7.7920465469360352,VG_official_w64,"Vanilla GASTON, CoSpaceFold-default structure"
+skin_A1B1_6unit,vanilla_gaston_cospacefold_auto_structure,5,oriented_unranked,0.56675196743970113,1257,1257,oriented__VG_official_S1tuned_structure,-1.1145474910736084,0.57328289747238159,VG_official_S1tuned_structure,"Vanilla GASTON, CoSpaceFold-auto structure"
+skin_A1B1_6unit,vanilla_gaston_oversized_512x3,6,oriented_unranked,-0.10146944087279111,1257,1257,oriented__VG_official_w512,-14.88719367980957,12.315033912658691,VG_official_w512,"Vanilla GASTON, oversized [512,512,512]"
+skin_A1B1_6unit,multi_gaston_author_input,7,oriented_unranked,0.59442781315945403,1257,1257,oriented__MG_authorC,-33.847259521484375,218.32888793945312,MG_authorC,"Multi-GASTON, author input"
+skin_A1B1_6unit,spacefold_default,8,default_oriented_no_rank,0.64456152469504757,1257,1257,oriented__SpaceFold_theta_default,0,1,SpaceFold_theta_default,SpaceFold default
+skin_C1D1,cospacefold_default,1,global_rank,0.92423109242287327,3550,3550,rank__S1,0,1,S1,CoSpaceFold default
+skin_C1D1,cospacefold_auto,2,global_rank,0.92627604941518915,3550,3550,rank__S1_tuned,0,1,S1_tuned,CoSpaceFold auto
+skin_C1D1,vanilla_gaston_default,3,oriented_unranked,0.075190888213609586,3550,3550,oriented__VG_official_official_20_20,-1.9129561185836792,3.7846119403839111,VG_official_official_20_20,"Vanilla GASTON, default"
+skin_C1D1,vanilla_gaston_cospacefold_default_structure,4,oriented_unranked,0.28106550993476165,3550,3550,oriented__VG_official_w64,-0.98810875415802002,2.1170730590820312,VG_official_w64,"Vanilla GASTON, CoSpaceFold-default structure"
+skin_C1D1,vanilla_gaston_cospacefold_auto_structure,5,oriented_unranked,-0.28444400326627667,3550,3550,oriented__VG_official_S1tuned_structure,-1.5929247140884399,1.5137239694595337,VG_official_S1tuned_structure,"Vanilla GASTON, CoSpaceFold-auto structure"
+skin_C1D1,vanilla_gaston_oversized_512x3,6,oriented_unranked,0.37446348676556501,3550,3550,oriented__VG_official_w512,-14.922597885131836,3.631129264831543,VG_official_w512,"Vanilla GASTON, oversized [512,512,512]"
+skin_C1D1,multi_gaston_author_input,7,oriented_unranked,0.6708646196304533,3550,3550,oriented__MG_authorC,-108.02428436279297,116.57688140869141,MG_authorC,"Multi-GASTON, author input"
+skin_C1D1,spacefold_default,8,default_oriented_no_rank,0.71493738061200018,3550,3550,oriented__SpaceFold_theta_default,0,1,SpaceFold_theta_default,SpaceFold default

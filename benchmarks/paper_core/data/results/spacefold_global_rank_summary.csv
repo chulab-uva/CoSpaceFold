@@ -1,0 +1,4 @@
+dataset,benchmark,reference,prediction_scale,method,n_spots,n_units,spearman_pooled,pearson_pooled,n_pairs,w1_mean,w1_mean_explicit,method_legacy,display_label
+skin_A1B1_6unit,krt14,signed|valid,global_rank,spacefold_default,1257,6,0.64456152469504757,0.64740066269470664,15,0.10847030828250136,0.10847030828250138,SpaceFold_theta_default,SpaceFold default
+skin_C1D1,krt14,signed|valid,global_rank,spacefold_default,3550,9,0.71493738061200018,0.68554319359178262,36,0.051241726724999,0.051241726724998993,SpaceFold_theta_default,SpaceFold default
+SI_C1D1,si_marker,zc,global_rank,spacefold_default,4269,12,0.81629914535386838,0.80702052188231899,66,0.057055562519390944,0.057055562519390951,SpaceFold_theta_default,SpaceFold default

@@ -1,0 +1,17 @@
+{
+ "written_utc": "2026-10-12T19:14:55+00:00",
+ "edition": "US Letter layout (every page of every PDF 612 x 792 pt) with Figure 10 (Vanilla GASTON architecture scan); Figures 1-9 not redrawn in this build",
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "pillow": "12.3.0",
+  "reportlab": "4.4.9",
+  "pypdf": "6.10.0"
+ },
+ "platform": "Linux-6.17.0-1029-nvidia-aarch64-with-glibc2.39",
+ "machine": "aarch64",
+ "note": "reportlab and pypdf were imported from a separate directory via PYTHONPATH during the build; they are not shipped in the package"
+}

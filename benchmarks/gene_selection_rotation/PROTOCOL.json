@@ -1,0 +1,150 @@
+{
+ "task": "Independent comparison of SVG selectors per tissue unit: official SPARK-X vs custom invariant-basis F-test vs non-spatial HVG",
+ "frozen_utc": "2026-10-16T22:57:07+00:00",
+ "simulation_spec_sha256": "d41890404151a3292a90a1289d81363c6249392f08cb0174d350596a50f0d45f",
+ "cohorts": {
+  "skin_A1B1_6unit": {
+   "display": "telogen skin",
+   "cohort": "/workspace/run_gaston/benchmark_10000_exclude_b134_20261005/inputs/skin_A1B1_6unit/cohort.csv",
+   "n_units": 6
+  },
+  "skin_C1D1": {
+   "display": "anagen skin",
+   "cohort": "/workspace/run_gaston/benchmark_10000_exclude_b134_20261005/inputs/skin_C1D1/cohort.csv",
+   "n_units": 9
+  },
+  "SI_C1D1": {
+   "display": "small intestine",
+   "cohort": "/workspace/run_gaston/benchmark_10000_exclude_b134_20261005/inputs/SI_C1D1/cohort.csv",
+   "n_units": 12
+  }
+ },
+ "data_rules": [
+  "measured raw UMI counts only (no deconvolution, gene PCs, cell-type fractions or depth axis)",
+  "exact cohort barcodes; strict one-to-one join; no new spot QC",
+  "every method runs per tissue unit; coordinates of different units are never pooled",
+  "genes identified by Ensembl ID; duplicated symbols are kept as separate IDs",
+  "coordinates: cohort x, y in full-resolution image pixels, original scale (no separate x/y standardisation)"
+ ],
+ "gene_universe": {
+  "rule": ">= 10 spots with a count in the unit AND symbol not matching ^(mt-|Rpl|Rps|Mt-) (case-insensitive)",
+  "fixed_from": "raw counts of the unit, before any method output",
+  "shared_by": [
+   "A",
+   "B",
+   "C"
+  ]
+ },
+ "methods": {
+  "A": {
+   "name": "official SPARK-X",
+   "implementation": "R package SPARK (github.com/xzhoulab/SPARK) commit a8b4bf27b804604dfda53da42992f100b8e4e727, function sparkx()",
+   "call": "sparkx(count_in = raw universe counts (genes x spots, dgCMatrix), locus_in = n x 2 coordinates, X_in = NULL, numCores = 1, option = 'mixture')",
+   "outputs": [
+    "stats (11 kernels)",
+    "res_stest p (11 kernels)",
+    "res_mtest combinedPval (ACAT) and adjustedPval (BY)"
+   ],
+   "native_rule": "BY adjustedPval < 0.05"
+  },
+  "B": {
+   "name": "Custom invariant-basis F-test",
+   "implementation": "inputs/custom_source/cospacefold/features.py executed verbatim (build_kernels_inv, kernel_pvals, acat, bh, spark_unit)",
+   "pipeline": "library size = sum over ALL genes of the spot; Y = log1p(1e4 * x / library); centred within unit; blocks linear (2), polynomial deg 2-3 (7), 12 farthest-point landmarks x 2 bandwidths RBF (24); projection F-test per block with df (m, n - m - 1); ACAT over blocks; BH",
+   "native_rule": "BH q < 0.05",
+   "validation": "the frozen spark_unit() is also called on every unit at the original coordinates and its gene set must equal the wrapper's"
+  },
+  "C": {
+   "name": "non-spatial HVG (Scanpy seurat_v3)",
+   "implementation": "scanpy.pp.highly_variable_genes",
+   "args": {
+    "flavor": "seurat_v3",
+    "n_top_genes": 2000,
+    "batch_key": null
+   },
+   "input": "raw universe counts of the unit (spots x genes); coordinates never read",
+   "ranking": "variances_norm descending; ties by gene ID",
+   "native_rule": "top 2000 (no P value, no q value)"
+  }
+ },
+ "rules": {
+  "native": "A: BY q < 0.05 (official adjustedPval); B: BH q < 0.05 (frozen); C: top 2000 HVG",
+  "common_BY": "BY q < 0.05 recomputed on each spatial method's combined raw P (A, B)",
+  "common_BH": "BH q < 0.05 recomputed on each spatial method's combined raw P (A, B)",
+  "note": "all three rules are reported; none is chosen by its result"
+ },
+ "top_k": {
+  "k": [
+   100,
+   500,
+   1000,
+   2000
+  ],
+  "ranking": "A, B: combined raw P ascending; C: variances_norm descending; exact ties by gene ID ascending; boundary ties recorded; k larger than the universe -> not computed (coverage recorded)"
+ },
+ "rank_agreement": "Spearman correlation of the full rankings within the shared universe; direction unified (smaller P / larger normalised variance = higher); ties averaged and counted",
+ "cross_unit": {
+  "k": [
+   100,
+   500
+  ],
+  "rule": "per cohort and method, for each unit pair: re-rank each unit's genes inside the intersection of the two universes, take top k, overlap = |intersection| / k; universe intersection size, spot numbers and detection reported; descriptive only"
+ },
+ "cohort_union": "per cohort, union over units of each method's native list; secondary, no FDR claim",
+ "example_maps": {
+  "unit": "first unit of each cohort (telogen A1_1, anagen C1_1, small intestine C1_1)",
+  "categories": "native lists: shared (A and B), custom-only, SPARKX-only; 3 genes each; custom-only by B rank, SPARKX-only by A rank, shared by max(rank A, rank B); ties by gene ID",
+  "plots": "raw count and CP10k-log1p maps of the same spots"
+ },
+ "rotation": {
+  "angles": [
+   0,
+   15,
+   30,
+   37,
+   45,
+   60,
+   75,
+   90
+  ],
+  "centre": "unit centroid (coordinate mean)",
+  "direction": "counter-clockwise in the (x, y) plane",
+  "translation": "(10.0 r, -7.0 r), r = RMS distance of the unit's spots to the centroid",
+  "combined": "rotate 37 degrees about the centroid, then translate",
+  "variants": [
+   "rot00",
+   "rot15",
+   "rot30",
+   "rot37",
+   "rot45",
+   "rot60",
+   "rot75",
+   "rot90",
+   "trans",
+   "rot37_trans"
+  ],
+  "compared_with": "each method's own original-coordinate output",
+  "hvg": "run on rot00 and rot37_trans; identical outputs verified; other variants reuse rot00 and are labelled reused"
+ },
+ "calibration": {
+  "panel": "per unit, <= 1000 universe genes, stratified random sample over 5 log-mean x 4 detection-rate quantile bins, proportional allocation, seed config.seed_for('panel', dataset, unit); chosen before any method p-value",
+  "permutation": "100 permutations of complete count rows over the fixed coordinates (identical for A and B); custom library = full-row total",
+  "depth": "100 replicates: counts ~ Multinomial(real spot total UMI, fixed gene proportions incl. one background category); common >= 10-spot detection filter per replicate",
+  "reported": "per replicate: P < .01/.05/.1 fractions, rejections under native / common BY / common BH, R > 0, P histogram; Pr(R > 0) with Clopper-Pearson 95% intervals (units are not independent)"
+ },
+ "positive_control": "SIMULATION_SPEC.json (sha256 d41890404151a3292a90a1289d81363c6249392f08cb0174d350596a50f0d45f)",
+ "seeds": {
+  "master": 20261016,
+  "rule": "sha256 of the master seed and string keys (config.seed_for)"
+ },
+ "compute": {
+  "max_concurrent_processes": 8,
+  "threads_per_process": 1,
+  "gpu": false
+ },
+ "not_done": [
+  "no CoSpaceFold / GASTON training, PCA, MI, alignment or model selection",
+  "no recomputation of old correlation / AUROC / W1",
+  "no change to counts, cohorts, models, caches or manuscript files"
+ ]
+}

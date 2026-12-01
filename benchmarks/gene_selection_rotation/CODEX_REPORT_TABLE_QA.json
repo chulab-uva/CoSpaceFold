@@ -1,0 +1,108 @@
+{
+  "checked_utc": "2026-10-17T00:12:00.771024+00:00",
+  "scope": "Independent consistency review of delivered tables and quoted summaries, not a rerun of the scientific tests. Large per-gene test matrices remain on Spark.",
+  "checks": {
+    "download_sha256_verified": 98,
+    "overlap_arithmetic": true,
+    "rotation_coverage_27x9x3": true,
+    "calibration_summary_matches_10800_replicate_rows": true,
+    "simulation_ranking_243_groups_x20": true
+  },
+  "overlap": {
+    "telogen skin": {
+      "n_units": 6,
+      "native_median_sparkx": 171.5,
+      "native_median_custom": 703.5,
+      "native_jaccard_median": 0.22339585532392137,
+      "top500_overlap_medians": {
+        "A-B": 0.618,
+        "A-C": 0.271,
+        "B-C": 0.379
+      }
+    },
+    "anagen skin": {
+      "n_units": 9,
+      "native_median_sparkx": 630,
+      "native_median_custom": 1335,
+      "native_jaccard_median": 0.3271428571428571,
+      "top500_overlap_medians": {
+        "A-B": 0.576,
+        "A-C": 0.258,
+        "B-C": 0.474
+      }
+    },
+    "small intestine": {
+      "n_units": 12,
+      "native_median_sparkx": 2471.5,
+      "native_median_custom": 3616.0,
+      "native_jaccard_median": 0.41483840718086196,
+      "top500_overlap_medians": {
+        "A-B": 0.523,
+        "A-C": 0.193,
+        "B-C": 0.40700000000000003
+      }
+    }
+  },
+  "rotation": {
+    "A": {
+      "changed_variants": 176,
+      "changed_units": 26,
+      "min_jaccard": 0.08463251670378619,
+      "units_any_J_below_09": 24,
+      "units_any_J_below_05": 10
+    },
+    "B": {
+      "changed_variants": 18,
+      "changed_units": 7,
+      "min_jaccard": 0.8778523489932886,
+      "units_any_J_below_09": 1,
+      "units_any_J_below_05": 0
+    }
+  },
+  "permutation_calibration": {
+    "A": {
+      "frac_p_lt_0_01_mean": 0.009230000000000002,
+      "frac_p_lt_0_05_mean": 0.04882999999999999,
+      "PrRgt0_native": 0.0,
+      "PrRgt0_common_BY": 0.0,
+      "PrRgt0_common_BH": 0.02,
+      "PrRgt0_native_range": [
+        0.0,
+        0.03
+      ]
+    },
+    "B": {
+      "frac_p_lt_0_01_mean": 0.02005,
+      "frac_p_lt_0_05_mean": 0.06771999999999999,
+      "PrRgt0_native": 0.68,
+      "PrRgt0_common_BY": 0.38,
+      "PrRgt0_common_BH": 0.68,
+      "PrRgt0_native_range": [
+        0.34,
+        0.82
+      ]
+    }
+  },
+  "simulation_AP_median_of_unit_means": {
+    "low": {
+      "A": 0.5825674030822381,
+      "B": 0.5263083452240148,
+      "C": 0.2986313937117115
+    },
+    "high": {
+      "A": 0.914584318450098,
+      "B": 0.9006308678029671,
+      "C": 0.6226759307618713
+    },
+    "distractor": {
+      "A": 0.9158914390792335,
+      "B": 0.9029553906740038,
+      "C": 0.4014292123583544
+    }
+  },
+  "report_caveats": [
+    "Exact animal-to-capture-area mapping is not independently confirmed; report statements that all units come from the same animal must not be relied upon.",
+    "No claim of exact numerical rotation invariance for the current custom implementation.",
+    "Permutation results are conditional on 1000-gene panels and 100 permutations per unit."
+  ]
+}

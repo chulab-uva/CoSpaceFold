@@ -1,0 +1,224 @@
+{
+ "started_utc": "2026-10-11T03:49:16+00:00",
+ "checks": [],
+ "max_abs_diff": {},
+ "finished_utc": "2026-10-11T03:49:21+00:00",
+ "seconds": 5.0,
+ "tolerance": 1e-09,
+ "passed": true,
+ "comparisons": {
+  "stored rank = rank(oriented)": {
+   "n": 30,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure1 KRT14 Spearman": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure1 W1 global rank": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure1 mean adjacent AUROC": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure1 W1 linear min-max": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure2/3 Spearman": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure7 selected Spearman": {
+   "n": 6,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure7 selected W1": {
+   "n": 6,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure5 KRT14 Spearman (candidates)": {
+   "n": 520,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure5 mean adjacent AUROC (candidates)": {
+   "n": 780,
+   "max_abs_diff": 2.220446049250313e-16,
+   "passed": true
+  },
+  "Figure5 W1 (candidates)": {
+   "n": 780,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure7 candidate Spearman": {
+   "n": 180,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure7 candidate W1": {
+   "n": 180,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold stored rank = rank(oriented)": {
+   "n": 3,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure1 Spearman": {
+   "n": 2,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure1 W1 rank": {
+   "n": 2,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure1 AUROC": {
+   "n": 2,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure5 AUROC": {
+   "n": 3,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure5 W1 rank": {
+   "n": 3,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "SpaceFold Figure5 KRT14 Spearman (skin mask)": {
+   "n": 2,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure5 selected candidate = saved selection index (seed)": {
+   "n": 27,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure5 selected candidate = saved selection index (lasso)": {
+   "n": 3,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure7 selected seed = saved selection index": {
+   "n": 6,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 x (warm-up) raw": {
+   "n": 240,
+   "max_abs_diff": 2.220446049250313e-16,
+   "passed": true
+  },
+  "Figure6 y (no warm-up) raw": {
+   "n": 240,
+   "max_abs_diff": 1.1102230246251565e-16,
+   "passed": true
+  },
+  "Figure6 x plotted": {
+   "n": 240,
+   "max_abs_diff": 2.220446049250313e-16,
+   "passed": true
+  },
+  "Figure6 y plotted": {
+   "n": 240,
+   "max_abs_diff": 1.1102230246251565e-16,
+   "passed": true
+  },
+  "Figure6 selected flags = saved selection indices": {
+   "n": 240,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 higher flags": {
+   "n": 240,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 panel count warmup_higher": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 panel count nowarmup_higher": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 panel count ties": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 panel n": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 selected seed (warm-up)": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure6 selected seed (no warm-up)": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure2/3 plotted axis = frozen axis": {
+   "n": 16,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure8/9 plotted signed distance = reference": {
+   "n": 2,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure4 fixed_mean4": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure4 pair AUROC": {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "passed": true
+  },
+  "Figure4 plotted axis = frozen axis": {
+   "n": 8,
+   "max_abs_diff": 0.0,
+   "passed": true
+  }
+ },
+ "n_comparisons": 4169,
+ "definitions": {
+  "rank": "(average rank - 1)/(N - 1) over all cohort spots",
+  "spearman": "scipy spearmanr of the global rank against the unranked reference over the mask (KRT14 decided-side spots; SI all spots)",
+  "w1": "scipy wasserstein_distance between the two units' rank values on the mask, equal-weight mean over all unit pairs",
+  "auroc": "Mann-Whitney directed AUROC (ties 0.5), later zone positive, >= 10 spots per side, equal-weight mean over the pairs"
+ },
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1"
+ }
+}

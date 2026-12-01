@@ -1,0 +1,10 @@
+cohort,dataset,row,method_public,upstream,source,status,rho_pooled,rho_unit_mean,negative_units,pearson_pooled,auroc_pooled_mean,auroc_unit_mean,w1_global_rank,marker_rho_pooled,selected_seed
+telogen skin,skin_A1B1_6unit,S1,CoSpaceFold default,BASELINE_INHOUSE,cache_baseline,baseline (frozen cache),0.92498,0.952408,0/6,0.913209,0.905667,0.903965,0.114955,0.705077,29
+telogen skin,skin_A1B1_6unit,S1,CoSpaceFold default,SPARKX,this_experiment_partial_lock,partial lock,0.860276,0.841487,0/6,0.855611,0.914886,0.916817,0.141655,0.749968,28
+telogen skin,skin_A1B1_6unit,S1,CoSpaceFold default,GLMPCA,this_experiment_partial_lock,partial lock,0.669924,0.841098,0/6,0.672249,0.836111,0.92231,0.286595,0.619832,4
+anagen skin,skin_C1D1,S1,CoSpaceFold default,BASELINE_INHOUSE,cache_baseline,baseline (frozen cache),0.924231,0.927046,0/9,0.905412,0.886558,0.89549,0.0570885,0.718757,28
+anagen skin,skin_C1D1,S1,CoSpaceFold default,SPARKX,this_experiment_partial_lock,partial lock,0.91948,0.927949,0/9,0.900772,0.88585,0.894379,0.0604167,0.730984,21
+anagen skin,skin_C1D1,S1,CoSpaceFold default,GLMPCA,this_experiment_partial_lock,partial lock,0.925888,0.936154,0/9,0.909658,0.883145,0.892591,0.0586636,0.706446,28
+small intestine,SI_C1D1,S1,CoSpaceFold default,BASELINE_INHOUSE,cache_baseline,baseline (frozen cache),0.811553,0.811311,0/12,0.807431,0.84089,0.849254,0.0497531,,6
+small intestine,SI_C1D1,S1,CoSpaceFold default,SPARKX,this_experiment_partial_lock,partial lock,0.810409,0.808678,0/12,0.807585,0.837378,0.848585,0.0502182,,19
+small intestine,SI_C1D1,S1,CoSpaceFold default,GLMPCA,this_experiment_partial_lock,partial lock,0.820931,0.821963,0/12,0.816805,0.84134,0.854599,0.0526327,,26

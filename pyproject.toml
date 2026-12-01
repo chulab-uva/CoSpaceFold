@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cospacefold"
+version = "0.2.3"
+description = "One shared one-dimensional coordinate (isodepth) across tissue units of spatial transcriptomics data, from counts, positions, tissue units and cell-type fractions"
+readme = "README.md"
+requires-python = ">=3.10"
+# No license has been chosen for cospacefold itself, so none is declared (no `license` field). The vendored GASTON network file is BSD-3-Clause (Princeton University):
+# its license text is shipped in THIRD_PARTY_NOTICES.md (also inside the package as cospacefold/THIRD_PARTY_NOTICES.md). license-files only ships that notice.
+license-files = ["THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.3", "torch>=2.0", "matplotlib>=3.7"]
+
+[project.urls]
+Repository = "https://github.com/chulab-uva/CoSpaceFold"
+Documentation = "https://github.com/chulab-uva/CoSpaceFold/blob/main/docs/REFERENCE.md"
+
+[project.optional-dependencies]
+io = ["scanpy>=1.9", "anndata>=0.9"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cospacefold*"]
+
+[tool.setuptools.package-data]
+cospacefold = ["_vendor/*.py", "*.md"]
