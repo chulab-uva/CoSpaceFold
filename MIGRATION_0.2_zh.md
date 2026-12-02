@@ -69,7 +69,7 @@
 - `REPRODUCTION_zh.md`：0.1.0 对 2026-10-05 benchmark 的历史复现报告，不适用于 0.2.0。
 - `examples/legacy_v0_1/`：0.1 的复现 script，只能用 0.1.0 的 package 运行。
 - 旧 tutorial（`tutorials/beginner/`、`tutorials/beginner_en/`、`tutorials/practical_en/` 以及对应的 zip bundle）是 0.1 的历史材料，原样保留，没有重建，也没有改写：它们安装其中附带的 0.1.0 wheel，在 constructor 中传入 `ref_celltype` / `ref_high`（0.2 会以 `TypeError` 拒绝），其中保存的输出是 0.1 reference-oriented procedure 的结果，不是当前 spectral alignment 的结果。
-- 当前的 tutorial 是 0.2.2 新增的 `tutorials/current/`（英文 notebook + README；只用 synthetic data，可以在没有真实数据的情况下运行）。`tutorials/README.md` 说明了哪些是当前材料、哪些是历史材料。
+- 当前教程为 [`tutorials/small_intestine/`](tutorials/small_intestine/README.md)：真实小肠数据、保存好的 CoSpaceFold auto 拟合和完整图示。原模拟数据教程已移除，开发检查放在 `tests/manual/`。
 
 ## 10. 0.2.1 → 0.2.2：当前 tutorial 与安装说明（数值不变）
 

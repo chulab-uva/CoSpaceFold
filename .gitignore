@@ -10,9 +10,6 @@ dist/
 # work folders and outputs written by the README quick start and the tutorials
 /runs/
 /results/
-tutorials/current/data/
-tutorials/current/runs/
-tutorials/current/results/
 
 # small-intestine tutorial data: a GitHub release asset, never git blobs (see tutorials/small_intestine/README.md)
 tutorials/small_intestine/inputs/

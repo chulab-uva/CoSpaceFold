@@ -5,12 +5,10 @@ include THIRD_PARTY_NOTICES.md
 include PROVENANCE.md
 include pyproject.toml
 recursive-include cospacefold *.py *.md
-recursive-include tests *.py
+recursive-include tests *.py *.md *.ipynb
 recursive-include examples *.py *.md
 recursive-include docs *.md
 include tutorials/README.md
-recursive-include tutorials/current *.md *.ipynb
-recursive-include tutorials/developer *.ipynb
 include tutorials/small_intestine/README.md tutorials/small_intestine/DATA_ASSET.json tutorials/small_intestine/DATA_NOTICE.md
 recursive-include tutorials/small_intestine/tutorial *.md *.ipynb
 recursive-include tutorials/small_intestine/scripts *.py *.R *.md

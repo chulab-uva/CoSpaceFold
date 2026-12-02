@@ -1,7 +1,9 @@
-# CoSpaceFold tutorials
+# CoSpaceFold tutorial
 
-- [`current/`](current/README.md): **start here.** A complete analysis, from loading your files to saving the results. Without data it runs on a small simulated example in seconds and does not fit a model.
-- [`small_intestine/`](small_intestine/README.md): a worked example on real data, CoSpaceFold auto on two Visium slides of mouse small intestine (12 tissue units, 4,269 spots). It loads a saved fit by default; its data are a separate download from the GitHub release. The notebook can be read on GitHub with all results without downloading anything.
-- `developer/CoSpaceFold_solver_reference.ipynb`: checks of the method for developers (the alignment step and a very short test fit). You do not need it to analyse data.
+**[Start here: mouse small intestine](small_intestine/README.md).** This tutorial uses two Visium slides from the SpaceFold study: 12 tissue units and 4,269 spots, with cell-type fractions from BayesPrism.
 
-Tutorials of CoSpaceFold 0.1 are not part of this repository; they used settings (`ref_celltype`, `ref_high`) that version 0.2 no longer accepts.
+The notebook walks through loading the data, running CoSpaceFold auto, orienting the coordinate, and plotting cell-type fractions and cell-type-specific gene expression. It loads a saved fit by default; set `TRAIN = True` to fit again.
+
+- [Read the notebook with its results](small_intestine/tutorial/CoSpaceFold_small_intestine_auto.ipynb).
+- [Install the package and download the data](small_intestine/README.md#setup).
+- [API reference](small_intestine/tutorial/API_REFERENCE.md).

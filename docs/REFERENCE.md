@@ -1,6 +1,6 @@
 # CoSpaceFold reference
 
-This page collects the details behind the [README](../README.md) and the [tutorial](../tutorials/current/CoSpaceFold_current_tutorial.ipynb). Read the README first; come here when you need a specific detail. The small-intestine tutorial has its own [API reference](../tutorials/small_intestine/tutorial/API_REFERENCE.md) with every argument and default of the calls it uses.
+This page collects the details behind the [README](../README.md) and the [small-intestine tutorial](../tutorials/small_intestine/README.md). Read the README first; come here when you need a specific detail. The tutorial has its own [API reference](../tutorials/small_intestine/tutorial/API_REFERENCE.md) with every argument and default of the calls it uses.
 
 Contents:
 
@@ -178,7 +178,7 @@ out = run.orient_output(reference_celltype="Suprabasal", reference_high=False)
 
 **What a reversal changes.** The distance between two spots on the coordinate, and the Wasserstein (W1) distance between the coordinate distributions of two units, do not change. Correlations with any fixed quantity change sign, and an AUROC computed for a fixed direction becomes 1 − AUROC. When you report a number, say whether it was computed on the fitted or on the oriented coordinate (and with which reference).
 
-`../examples/orient_output_synthetic.py` is a small runnable example on simulated data.
+The [small-intestine notebook](../tutorials/small_intestine/tutorial/CoSpaceFold_small_intestine_auto.ipynb) shows how to orient a fitted coordinate using a cell-type fraction.
 
 ## Figures
 
@@ -272,7 +272,7 @@ Each training run (each seed, fold or rough axis) runs in its own process and sa
 
 **Version 0.1, the benchmark and this version.** The 2026-10-05 benchmark was computed with the procedure of version 0.1.0, which aligned the units with an iterative method oriented by a reference cell type. Version 0.2 replaces that step by the exact calculation and the direction rule described above, and trains its final networks from that alignment. It therefore does not claim numbers identical to 0.1.0 or to the benchmark. On the stored features and rough axes of the three benchmark datasets (without training networks), the 0.2 alignment equals the 0.1 alignment up to one reversal, with identical ranks at every spot, and the feature selection without the reference cell type selects the same features (`../CHANGELOG_zh.md`). The final networks of 0.2 were not rerun to reproduce the benchmark. The small-intestine tutorial contains one new 0.2.3 fit of one benchmark dataset; it is a tutorial result, not the benchmark result. The reported benchmark numbers are reproduced from the frozen predictions and references in [`../benchmarks/`](../benchmarks/).
 
-**Tutorials.** `../tutorials/current/` is the general tutorial for version 0.2.3, `../tutorials/small_intestine/` a worked example on real data, and `../tutorials/developer/` holds checks of the method. Tutorials of version 0.1 are not part of this repository.
+**Tutorial.** [`../tutorials/small_intestine/`](../tutorials/small_intestine/README.md) contains the real-data example for version 0.2.3, including a saved CoSpaceFold auto fit and all notebook results.
 
 **Examples.** `../examples/run_skin.py` and `../examples/run_small_intestine.py` run CoSpaceFold default or auto from the command line.
 

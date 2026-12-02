@@ -112,8 +112,7 @@ If needed, every value becomes 1 minus the value: the order of the spots is reve
 
 ## Documentation
 
-- [`tutorials/current/`](tutorials/current/README.md): a notebook that loads data, fits, plots and saves. Without data, it demonstrates the figures on a simulated axis and does not fit a model.
-- [`tutorials/small_intestine/`](tutorials/small_intestine/README.md): CoSpaceFold auto on two Visium slides of mouse small intestine, with a saved fit and SpaceFold figures drawn on the new coordinate. Its data are a separate download from the GitHub release (386 MB unpacked); the notebook is also readable on GitHub with all results.
+- **[Start with the small-intestine tutorial](tutorials/small_intestine/README.md).** Run CoSpaceFold auto on two Visium slides of mouse small intestine (12 tissue units, 4,269 spots), then plot cell-type fractions and cell-type-specific gene expression along the coordinate. The notebook includes all results and loads a saved fit by default. The real data and saved fit are a separate download from the GitHub release (386 MB unpacked).
 - [`docs/REFERENCE.md`](docs/REFERENCE.md): input formats, settings, outputs, figures and the computation step by step.
 - [`examples/`](examples/README.md): command-line scripts for CoSpaceFold default and auto.
 - [`benchmarks/`](benchmarks/README.md): the frozen predictions, references and stored statistics behind the reported benchmark numbers (29 MB), with a read-only summary command and an optional check that recomputes the statistics from the frozen predictions. Supporting inputs and per-gene results (1.2 GB) are a separate download. The benchmark numbers are reproduced from these frozen predictions, not by fitting again with this package version.

@@ -1,4 +1,4 @@
-"""Example of orienting a fitted coordinate after the fit with run.orient_output.   python examples/orient_output_synthetic.py [--workdir DIR]
+"""Example of orienting a fitted coordinate after the fit with run.orient_output.   python tests/manual/orient_output_synthetic.py [--workdir DIR]
 
 The data are synthetic (2 tissue units x 40 spots, 4 target features and a made-up cell-type fraction 'typeA'), and training uses a reduced CPU budget
 (3 seeds x (20 + 20) updates, allow_reduced_budget=True), so the run takes seconds. It writes only into --workdir (default: a new temporary directory).

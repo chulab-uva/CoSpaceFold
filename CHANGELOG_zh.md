@@ -1,5 +1,12 @@
 # CHANGELOG（cospacefold）
 
+## 2026-12-02：教程只保留真实 small-intestine 数据
+
+- 教程入口统一为 `tutorials/small_intestine/`，使用已有的 12 个 tissue units、4,269 个 spots、保存好的 CoSpaceFold auto 拟合与图。
+- 移除默认使用 simulated data 的通用教程。开发检查 notebook 和模拟数据方向检查脚本移至 `tests/manual/`，不再列为用户教程。
+- README、API 文档入口及打包文件同步更新。此次不新增 skin 教程；包代码、API、数据、保存的模型、图与 benchmark 均未改动。
+- 以下旧版本条目保留当时的路径，作为历史记录。
+
 > 公开的 repository 不包含 version 0.1 的历史材料（`REPRODUCTION_zh.md`、`MIGRATION_zh.md`、`provenance.json`、`examples/legacy_v0_1/`、旧 tutorial、zip bundle 与 wheel）；下文提到它们，只是作为记录。
 
 ## 0.2.3（2026-11-02）：使用性改进（数值不变）
