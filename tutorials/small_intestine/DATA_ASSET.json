@@ -1,8 +1,8 @@
 {
   "description": "Data of the small-intestine tutorial: prepared inputs, the saved CoSpaceFold auto fit, its results and SpaceFold figures, the BayesPrism output of the SpaceFold tutorial and SpaceFold's R plotting code. Extracts into tutorials/small_intestine/.",
-  "release_tag": "v0.2.3-review.1",
+  "release_tag": "v0.2.3",
   "asset": "cospacefold-small-intestine-data-v0.2.3.tar.gz",
-  "url": "https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3-review.1/cospacefold-small-intestine-data-v0.2.3.tar.gz",
+  "url": "https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3/cospacefold-small-intestine-data-v0.2.3.tar.gz",
   "sha256": "be98b038d7bc611f515d689e3cc413b6b71da3c188c881e6c0f3853e2e264f4b",
   "bytes": 338422718,
   "unpacked_files": 248,

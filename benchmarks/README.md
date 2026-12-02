@@ -21,10 +21,10 @@ This folder holds the frozen material behind the benchmark numbers reported for 
 | `input_feature_sensitivity/` | summary tables of the six alternative-input fits | adds, for each of the six CoSpaceFold default fits with SPARK-X or GLM-PCA gene features, the axes of all 30 seeds, the selected index, the frozen inputs and anchors, evaluation outputs and the evaluator source |
 | `historical_implementation/` | not included | the CoSpaceFold 0.1.0 source with its third-party notices, the original benchmark training, selection and evaluation source, the SpaceFold wrapper source, prepared training inputs and the locked references |
 
-The archive is `cospacefold-paper-benchmarks-20261201.tar.gz`, attached to the release `v0.2.3-review.1` (no account needed). It unpacks into one folder, `CoSpaceFold_paper_benchmarks/`, with the layout above. Its sha256 is in [`BENCHMARK_ASSET.json`](BENCHMARK_ASSET.json).
+The archive is `cospacefold-paper-benchmarks-20261201.tar.gz`, attached to the release `v0.2.3` (no account needed). It unpacks into one folder, `CoSpaceFold_paper_benchmarks/`, with the layout above. Its sha256 is in [`BENCHMARK_ASSET.json`](BENCHMARK_ASSET.json).
 
 ```
-curl -LO https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3-review.1/cospacefold-paper-benchmarks-20261201.tar.gz
+curl -LO https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3/cospacefold-paper-benchmarks-20261201.tar.gz
 shasum -a 256 cospacefold-paper-benchmarks-20261201.tar.gz      # Linux: sha256sum; compare with BENCHMARK_ASSET.json
 tar -xzf cospacefold-paper-benchmarks-20261201.tar.gz            # creates CoSpaceFold_paper_benchmarks/
 ```

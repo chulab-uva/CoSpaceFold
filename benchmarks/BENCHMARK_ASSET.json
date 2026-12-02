@@ -1,8 +1,8 @@
 {
   "description": "Full benchmark archive: everything in benchmarks/ plus the supporting inputs, per-gene results, all-seed outputs of the alternative-input fits and the historical source. Unpacks into CoSpaceFold_paper_benchmarks/ (about 1.21 GB).",
-  "release_tag": "v0.2.3-review.1",
+  "release_tag": "v0.2.3",
   "asset": "cospacefold-paper-benchmarks-20261201.tar.gz",
-  "url": "https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3-review.1/cospacefold-paper-benchmarks-20261201.tar.gz",
+  "url": "https://github.com/chulab-uva/CoSpaceFold/releases/download/v0.2.3/cospacefold-paper-benchmarks-20261201.tar.gz",
   "sha256": "154d9cb74525ef8fd093097312d21e13bd5838d0ee5a23402f1f89983e83b06c",
   "bytes": 964800668,
   "top_level_folder": "CoSpaceFold_paper_benchmarks",

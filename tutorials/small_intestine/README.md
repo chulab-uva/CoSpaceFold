@@ -45,7 +45,7 @@ python -m pip install ".[io]" jupyter pymupdf
 python tutorials/small_intestine/scripts/fetch_data.py
 ```
 
-This downloads `cospacefold-small-intestine-data-v0.2.3.tar.gz` from the GitHub release `v0.2.3-review.1` (no account needed), checks its sha256 against `DATA_ASSET.json`, unpacks it into `tutorials/small_intestine/` and checks the input files against `inputs/INPUT_LOCK.json`. It never overwrites existing folders. To download the file yourself (browser, `curl -LO`), use the address in `DATA_ASSET.json`, then run `fetch_data.py --archive <file>`.
+This downloads `cospacefold-small-intestine-data-v0.2.3.tar.gz` from the GitHub release `v0.2.3` (no account needed), checks its sha256 against `DATA_ASSET.json`, unpacks it into `tutorials/small_intestine/` and checks the input files against `inputs/INPUT_LOCK.json`. It never overwrites existing folders. To download the file yourself (browser, `curl -LO`), use the address in `DATA_ASSET.json`, then run `fetch_data.py --archive <file>`.
 
 **Step 3 (only to draw new SpaceFold figures).** Install R and, in R, the packages mixtools, mclust, expm, beeswarm, RColorBrewer, msir and jsonlite:
 

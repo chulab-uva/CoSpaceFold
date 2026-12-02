@@ -33,11 +33,7 @@ cd CoSpaceFold
 python -m pip install ".[io]"
 ```
 
-To install exactly the reviewed release, run `git checkout v0.2.3-review.1` before the `pip install`. Without git, download and unpack the source archive of that release and run the same `pip install` inside the unpacked folder:
-
-```
-https://github.com/chulab-uva/CoSpaceFold/archive/refs/tags/v0.2.3-review.1.zip
-```
+The [v0.2.3 release](https://github.com/chulab-uva/CoSpaceFold/releases/tag/v0.2.3) also includes an installable wheel and the tutorial data. See [installation alternatives](docs/REFERENCE.md#installation) if you do not use Git.
 
 - **Dependencies.** pip installs numpy, pandas, scipy, scikit-learn, PyTorch and matplotlib. `[io]` adds scanpy and anndata to read `.h5` / `.h5ad` files. Add `jupyter` for the notebooks.
 - **GPU.** Training uses an NVIDIA GPU when PyTorch can use CUDA, otherwise the CPU; Apple GPUs are not used. If the PyTorch that pip installs does not support your GPU, install the right PyTorch build first (see pytorch.org); pip keeps it.
@@ -119,7 +115,7 @@ If needed, every value becomes 1 minus the value: the order of the spots is reve
 
 ## License
 
-No software license has been chosen for CoSpaceFold yet. The repository is public so that it can be read, installed and run for review; terms for reuse have not been decided. Third-party code and data keep their own licenses, listed below.
+No software license has been chosen for CoSpaceFold yet. Third-party code and data keep their own licenses, listed below.
 
 ## Third-party code and data
 

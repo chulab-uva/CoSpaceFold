@@ -36,12 +36,12 @@ cd CoSpaceFold
 python -m pip install ".[io]"
 ```
 
-`git checkout v0.2.3-review.1` before the install pins the reviewed release. To open the tutorial notebooks as well, add Jupyter: `python -m pip install ".[io]" jupyter`.
+To install version 0.2.3 specifically, run `git checkout v0.2.3` before installing. To open the tutorial notebook as well, add Jupyter: `python -m pip install ".[io]" jupyter`.
 
 Without git, pip can install the package directly from the release tag (this installs the package only, without the tutorials):
 
 ```
-python -m pip install "cospacefold[io] @ https://github.com/chulab-uva/CoSpaceFold/archive/refs/tags/v0.2.3-review.1.zip"
+python -m pip install "cospacefold[io] @ https://github.com/chulab-uva/CoSpaceFold/archive/refs/tags/v0.2.3.zip"
 ```
 
 ### From a wheel file
